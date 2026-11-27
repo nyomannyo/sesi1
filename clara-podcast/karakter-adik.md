@@ -39,3 +39,8 @@ Polanya sama seperti Clara: nama depan, nama tengah, lalu Wijaya.
 - Jangan taruh dua karakter bicara dalam satu frame; lip-sync dua orang jauh lebih mahal dan rawan.
 - Pakai gaya **podcast dua kamera**: shot solo Clara dan shot solo adik bergantian, ditambah B-roll.
 - Studio sama, dengan mic kedua di sisi berlawanan.
+
+## Keputusan final (27 Nov 2026)
+- **Nama:** Kezia Joy Wijaya ("Kez")
+- **Suara ElevenLabs:** "Kezia Joy Wijaya" (`0yXq1oI0QknPvj3b25tw`), dari preview A desain suara Clara
+- **Foto pertama (Nano Banana 2.1, 65 kredit):** https://www.magnific.com/app/creation/6AknxGoiJO
